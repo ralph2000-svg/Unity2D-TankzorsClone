@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3034015695289134840
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1375631846312293290, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4586582941596646022, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5882232718046668417, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: canRotate
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5882232718046668417, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: bulletPrefab
+      value: 
+      objectReference: {fileID: 6271103227262209394, guid: e4da2aa973a57b546b4dff73b024689e, type: 3}
+    - target: {fileID: 5882232718046668417, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: criticalColor.b
+      value: 0.04870534
+      objectReference: {fileID: 0}
+    - target: {fileID: 5882232718046668417, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: criticalColor.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5882232718046668417, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: criticalColor.r
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5882232718046668417, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: detectionLayers.m_Bits
+      value: 256
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.29
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0024996314
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.009150901
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.00020909095
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.99995506
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -0.027
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 1.049
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914176372765370592, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -179.714
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687966156522942752, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8826389506478425873, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8907642372702204337, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_Name
+      value: Turretq ally Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8907642372702204337, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8907642372702204337, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
+      propertyPath: m_TagString
+      value: TurretAllied
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe55a2f5de720a34b854ecafbc4d6939, type: 3}
